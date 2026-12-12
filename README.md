@@ -22,8 +22,8 @@ The published comparison panel in Figure 2(a) and the Hanford site map are exter
 
 ## Inputs and numerical checks
 
-The baseline column is 10 m long with a 0.1 m grid and 0.02 month time step. Velocity is 0.1 m/month and dispersion is 0.1 m²/month. The three reactive cases share a reference retardation of 9.26446 at 1 kg/m³. Tables 4–7 and 9 are exported as CSV files. Breakthrough times are interpolated at the first threshold crossing. NaN indicates that a threshold was not reached during the simulation.
+The baseline column is 10 m long with a 0.1 m grid and 0.02 month time step. Velocity is 0.1 m/month and dispersion is 0.1 m²/month. The three reactive cases share a reference retardation of 9.26 at 1 kg/m³. Tables 4–7 and 9 are exported as CSV files. Breakthrough times are interpolated at the first threshold crossing. NaN indicates that a threshold was not reached during the simulation.
 
 Expected 50% breakthrough times at 5 m are 41.49, 384.47, 425.80 and 650.24 months for no sorption, linear, Langmuir and Freundlich sorption, respectively. For the Hanford pulse, peak times are approximately 7.54, 45.86 and 801.43 hours at reference retardations of 1, 3.5 and 17.
 
-The Figure 1 title omits the RMSE. For the 36-month linear case, the all-node calculation yields approximately 0.00364272 kg/m³. The report draft gives 0.00501016 kg/m³. The refinement CSV contains the computed values.
+The Figure 1 title omits the RMSE. For the 36-month linear case, the all-node calculation yields approximately 0.0036 kg/m³. The report draft gives 0.005016 kg/m³. The refinement CSV contains the computed values.

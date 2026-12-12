@@ -2,11 +2,7 @@
 
 It compares contaminant migration under no sorption, linear, Langmuir and Freundlich equilibrium sorption using a one-dimensional advection–dispersion model.
 
-## Reproduce the results
 
-1. Download the repository using Code → Download ZIP, then extract it.
-2. In MATLAB, set the **Current Folder** to the extracted directory containing `TransportFigures.m`.
-3. Type the following command in the Command Window and press Enter.
 
 ```matlab
 TransportFigures

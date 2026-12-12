@@ -3,13 +3,6 @@
 It compares contaminant migration under no sorption, linear, Langmuir and Freundlich equilibrium sorption using a one-dimensional advection–dispersion model.
 
 
-
-```matlab
-TransportFigures
-```
-
-Use base MATLAB R2020a or later. All inputs are defined in the script. Run the whole file to generate the figures and tables. The script creates a `results/` folder beside the script and writes 300 dpi PNG figures and CSV tables there. Re-running updates files with the same names.
-
 ## Report figures
 
 | Report figure | Output in results/ | What to look for |

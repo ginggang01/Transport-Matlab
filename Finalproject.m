@@ -1,24 +1,10 @@
-%% ACE635 FINAL PROJECT
-% Numerical Simulation of One-Dimensional Contaminant Transport
-% Considering Linear and Nonlinear Sorption
-%
-% Final integrated version:
+
 %   Part 1. Controlled sorption comparison
 %   Part 2. Numerical verification (Ogata-Banks + grid/time sensitivity)
 %   Part 3. Serrano (2003) benchmark-style checks
 %   Part 4. Sensitivity analyses
 %   Part 5. Hanford 300 Area U(VI) pulse-injection field application
 %
-% IMPORTANT:
-% - The controlled study is the main numerical experiment.
-% - The Hanford section is a simplified field-informed scenario analysis.
-% - It is NOT intended to reproduce the full 3-D transient Hanford system.
-%
-% Units in the controlled study:
-%   x [m], t [month], C [kg/m^3], v [m/month], D [m^2/month]
-%
-% Hanford section:
-%   x [m], t [day], C [ug/L], v [m/day], D [m^2/day]
 %
 % -------------------------------------------------------------------------
 clear; clc; close all;

@@ -1,4 +1,4 @@
-% Run the entire script to generate the report figures and tables.
+
 out = fullfile(fileparts(mfilename('fullpath')), 'results');
 if ~isfolder(out), mkdir(out); end
 p = struct('L',10,'dx',0.1,'dt',0.02,'v',0.1,'D',0.1,'theta',0.1,...
